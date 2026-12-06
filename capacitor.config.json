@@ -1,0 +1,13 @@
+{
+  "appId": "com.jajali.business",
+  "appName": "JAJALI Business",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
